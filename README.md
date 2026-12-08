@@ -28,13 +28,13 @@ resultado se publica como **reporte Markdown con graficas Mermaid**.
 ## Ultimo reporte
 
 <!-- LATEST_REPORT_START -->
-**Ultima corrida:** 2026-12-06 21:06 UTC - Veredicto `PASS`  
-Reporte completo: [`reports/report-2026-12-06_2106.md`](reports/report-2026-12-06_2106.md)
+**Ultima corrida:** 2026-12-08 02:48 UTC - Veredicto `PASS`  
+Reporte completo: [`reports/report-2026-12-08_0248.md`](reports/report-2026-12-08_0248.md)
 
 | Escenario | Muestras | Error % | p95 (ms) | req/s |
 | --- | --- | --- | --- | --- |
-| load | 16905 | 0.0% | 16.0 | 141.3 |
-| smoke | 161 | 0.0% | 20.0 | 5.57 |
+| load | 16638 | 0.0% | 22.0 | 139.12 |
+| smoke | 159 | 0.0% | 31.2 | 5.45 |
 <!-- LATEST_REPORT_END -->
 
 ---
